@@ -1,0 +1,38 @@
+# Ignore macOS system files
+.DS_Store
+
+# Ignore node_modules in both backend and admin panel
+backend/node_modules
+backend/assets
+backend/.env
+
+
+
+ 
+
+# Logs
+labourChoukAdminPanel/logs
+labourChoukAdminPanel/*.log
+labourChoukAdminPanel/npm-debug.log*
+labourChoukAdminPanel/yarn-debug.log*
+labourChoukAdminPanel/yarn-error.log*
+labourChoukAdminPanel/pnpm-debug.log*
+labourChoukAdminPanel/lerna-debug.log*
+ 
+labourChoukAdminPanel/node_modules
+labourChoukAdminPanel/dist
+labourChoukAdminPanel/dist-ssr
+labourChoukAdminPanel/*.local
+ 
+labourChoukAdminPanel/# Editor directories and files
+labourChoukAdminPanel/.vscode/*
+labourChoukAdminPanel/!.vscode/extensions.json
+labourChoukAdminPanel/.idea
+labourChoukAdminPanel/.DS_Store
+labourChoukAdminPanel/*.suo
+labourChoukAdminPanel/*.ntvs*
+labourChoukAdminPanel/*.njsproj
+labourChoukAdminPanel/*.sln
+labourChoukAdminPanel/*.sw?
+ 
+labourChoukAdminPanel/.env
